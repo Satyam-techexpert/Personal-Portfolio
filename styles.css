@@ -216,6 +216,7 @@ transform: rotateX(0deg) rotateY(360deg);
     background-size: cover;
     background-attachment: fixed;
     height: 100vh;
+    width: 100vw;
 }
 #info3{
      font-family:  'Arial Narrow', Arial, sans-serifz;
@@ -446,7 +447,7 @@ body{
 }
 @media screen and (max-width: 550px) {
     #info3,#background3{
-        height: 225vh;
+        height: 220vh;
     }
     #info3 li{
         font-size: smaller;
@@ -460,6 +461,21 @@ body{
         padding: 20px;
         flex-wrap: wrap;
         gap: 50px;
+    }
+    #contact{
+        height: 120vh;
+        width: 100vw;
+        margin-left: 2px;;
+    }
+    .contact-info{
+        width: 80vw;
+        height:auto;
+    }
+    .info-box span{
+        display: flex;
+        flex-wrap: wrap;
+        word-break: break-word;  
+        overflow-wrap: break-word;
     }
     
 }
@@ -510,6 +526,7 @@ body{
     align-items:center;
     padding:60px 10%;
     background-color: #000;
+    width: 100vw;
 }
 
 .contact-title{
@@ -532,10 +549,11 @@ body{
 
 .contact-container{
 
-    width:100%;
+    width:100vw;
     display:grid;
     grid-template-columns:1fr 1fr;
     gap:60px;
+    padding: 0px 50px;
 }
 
 .contact-info{
